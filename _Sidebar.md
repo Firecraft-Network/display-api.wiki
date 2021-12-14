@@ -1,6 +1,5 @@
-
 ***
-# Getting Started
+# `main(String[] args)`
 ### Home
 ### About
 # Tutorials
